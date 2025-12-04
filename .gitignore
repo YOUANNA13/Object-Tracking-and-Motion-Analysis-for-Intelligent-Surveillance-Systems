@@ -1,0 +1,17 @@
+﻿# Data
+data/raw/
+data/preprocessed/
+
+# Models
+models/deepsort/
+models/detection/
+
+# Outputs
+outputs/
+results/
+
+# VSCode / Python / OS files
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
